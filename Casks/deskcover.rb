@@ -1,5 +1,5 @@
 cask "deskcover" do
-  version "2.1.0"
+  version "2.1.1"
   sha256 :no_check
 
   url "https://macplus-software.com/downloads/DeskCover.zip",
