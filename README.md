@@ -93,6 +93,16 @@ brew install --cask macplus-software/tap/tab-finder
 
 More: https://noteifyapp.com/tab-finder/
 
+### Wins for Mac
+
+Window layouts right on the yellow window button: hold Option, point at the button and pick from six layouts. Or drag a window by its title bar and drop it on a layout in the strip at the top of the screen.
+
+```sh
+brew install --cask macplus-software/tap/wins
+```
+
+More: https://noteifyapp.com/wins-for-mac/
+
 ## Contact
 
 Questions or problems with a cask: feedback@noteifyapp.com
